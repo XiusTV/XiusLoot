@@ -1,0 +1,30 @@
+## Interface: 16001
+## Title: |cffFFD100Xius|r Loot
+## Notes: Modular raid loot distribution, roll tracking, soft reserves, priority lists, trade timers, and roster tools integrated with Xius Core. Type /xloot
+## Author: Xius
+## Version: 1.1.0
+## IconTexture: Interface\Icons\INV_Misc_Bag_10_Green
+## Group: XiusCore
+## X-Part-Of: XiusCore
+## Dependencies: XiusCore
+## SavedVariables: XiusLootDB
+## SavedVariablesPerCharacter: XiusLootCharDB
+## DefaultState: enabled
+
+Core.lua
+SoftRes.lua
+Priority.lua
+PlusOne.lua
+History.lua
+RollTracker.lua
+RollPopup.lua
+TradeTimers.lua
+AutoLoot.lua
+FastLoot.lua
+AutoRoll.lua
+Hotkeys.lua
+TradeAnnounce.lua
+Roster.lua
+Browser.lua
+UI.lua
+Settings.lua

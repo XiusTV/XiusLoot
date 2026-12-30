@@ -1,0 +1,10 @@
+package-as: XiusLoot
+
+required-dependencies:
+  - xius-core
+
+ignore:
+  - .github
+  - .gitignore
+  - .wowluarc.json
+  - "*.zip"
